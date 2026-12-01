@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const DEFAULT_CONTRACT = "0x2b539ea86c7b6111ca91494ef5b4aa21b8e8cf0f0";
+const DEFAULT_CONTRACT = "0x89c901b44738a24be4448b126c8e6f73cf8da120";
 
 const MAJOR_COINS = [
 "bitcoin",

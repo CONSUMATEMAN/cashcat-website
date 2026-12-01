@@ -22,14 +22,14 @@ Zap,
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 
-const CONTRACT = "0x2b539ea86c7b6111ca91494ef5b4aa21b8e8cf0f";
+const CONTRACT = "0x89c901b44738a24be4448b126c8e6f73cf8da120";
 
 const LINKS = {
 telegram: "https://t.me/cashcatgroup",
 pancake:
-"https://pancakeswap.finance/swap?outputCurrency=0x2b539ea86c7b6111ca91494ef5b4aa21b8e8cf0f",
+"https://pancakeswap.finance/swap?outputCurrency=0x89c901b44738a24be4448b126c8e6f73cf8da120",
 chart:
-"https://poocoin.app/tokens/0x2b539ea86c7b6111ca91494ef5b4aa21b8e8cf0f",
+"https://poocoin.app/tokens/0x89c901b44738a24be4448b126c8e6f73cf8da120",
 maestro: "https://t.me/MaestroSniperBot",
 };
 
@@ -530,17 +530,17 @@ scroll-behavior: smooth;
         <div className="mt-8 flex flex-wrap items-center justify-center gap-x-7 gap-y-3 text-xs font-semibold text-white/40 lg:justify-start">
           <span className="flex items-center gap-2">
             <Check className="h-4 w-4 text-emerald-400" />
-            1,000,000 Supply
+            100 Trillion Supply
           </span>
 
           <span className="flex items-center gap-2">
             <Check className="h-4 w-4 text-emerald-400" />
-            2% Tax
+            5% Tax
           </span>
 
           <span className="flex items-center gap-2">
             <Check className="h-4 w-4 text-emerald-400" />
-            2% Max Wallet
+            3% Max Wallet
           </span>
         </div>
       </div>
@@ -571,21 +571,21 @@ scroll-behavior: smooth;
   <section className="border-y border-white/8 bg-white/[0.025]">
     <div className="mx-auto grid max-w-7xl grid-cols-1 divide-y divide-white/8 px-5 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-8">
       <div className="px-5 py-7 text-center sm:py-9">
-        <p className="text-3xl font-black text-white">1M</p>
+        <p className="text-3xl font-black text-white">100T</p>
         <p className="mt-1 text-xs font-bold uppercase tracking-[0.2em] text-white/35">
           Total Supply
         </p>
       </div>
 
       <div className="px-5 py-7 text-center sm:py-9">
-        <p className="text-3xl font-black text-amber-300">2%</p>
+        <p className="text-3xl font-black text-amber-300">5%</p>
         <p className="mt-1 text-xs font-bold uppercase tracking-[0.2em] text-white/35">
           Tax
         </p>
       </div>
 
       <div className="px-5 py-7 text-center sm:py-9">
-        <p className="text-3xl font-black text-white">2%</p>
+        <p className="text-3xl font-black text-white">3%</p>
         <p className="mt-1 text-xs font-bold uppercase tracking-[0.2em] text-white/35">
           Max Wallet
         </p>
